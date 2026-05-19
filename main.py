@@ -1,5 +1,6 @@
 import asyncio
 import os
+
 from parser import Parser
 
 
@@ -8,7 +9,7 @@ async def main():
         w = '3440'
         h = '1440'
 
-        anime = await parser.get_category(w=w, h=h, page=1)
+        anime = await parser.get_category(w=w, h=h, category='anime', page=1)
 
         for i in anime['data']:
             ids = i['id']
